@@ -2,6 +2,9 @@
 
 This repository contains a simulation-based research benchmark for adaptive selection of star-centroiding algorithms under simulated spaceborne noise. The project compares static classical centroiding methods with lightweight adaptive selectors, then uses controlled stress tests to identify nonlinear failure boundaries and algorithm-switching regions.
 
+<img width="2422" height="1957" alt="image" src="https://github.com/user-attachments/assets/a9065358-bb36-4b38-b5f1-af293d30f0fa" />
+
+
 ## Research Motivation
 
 Star trackers require accurate centroid estimates while operating under runtime and implementation constraints. Classical methods such as center of gravity (COG), weighted centroiding, and iterative refinement can perform similarly in many regimes, but their relative behavior changes under low SNR, artifacts, motion blur, PSF mismatch, and other degradations. This repository studies whether a lightweight selector can choose among existing algorithms to approach oracle behavior without introducing heavy computational overhead.
