@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite this repository and the associated manuscript/preprint."
+title: "Adaptive Star-Centroiding Algorithm Selection and Stress-Test Analysis Under Simulated Spaceborne Noise"
+type: software
+authors:
+  - family-names: "Chadda"
+    given-names: "Eshan"
+year: 2026
+repository-code: "https://github.com/eshan027/adaptive-star-centroiding-stress-analysis"
+license: "MIT"

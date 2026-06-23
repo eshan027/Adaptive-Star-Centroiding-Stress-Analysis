@@ -1,0 +1,44 @@
+file_path,purpose,source_folder,included_excluded_reason
+README.md,Research repository overview and run instructions,Created for GitHub repo,Included: required top-level documentation
+requirements.txt,Python package requirements inferred from imports,StarTrackerBench_complete_package/code/requirements.txt,Included: required environment file
+.gitignore,Ignore generated outputs caches and build artifacts,Created for GitHub repo,Included: required repository hygiene file
+LICENSE,MIT License for research code,Created for GitHub repo,Included: required license file
+CITATION.cff,Repository citation metadata,Created for GitHub repo,Included: required citation metadata
+REPRODUCIBILITY.md,Exact commands for smoke benchmark full benchmark and stress tests,Created for GitHub repo,Included: required reproducibility guide
+PROJECT_STATUS.md,Current project and publication status,Created for GitHub repo,Included: required status note
+repo_file_manifest.csv,Included and excluded file manifest,Created for GitHub repo,Included: required manifest
+repo_quality_check.md,Repository quality and privacy check report,Created for GitHub repo,Included: required quality report
+config/default_config.yaml,Clean default configuration,StarTrackerBench_complete_package/code/config.yaml,Included: needed to run benchmark and stress tests
+data_sample/README.md,Explains how to generate sample data,Created for GitHub repo,Included: avoids committing large generated datasets
+scripts/run_pipeline.py,Main benchmark entrypoint,StarTrackerBench_complete_package/code/run_pipeline.py,Included: needed to run benchmark
+scripts/run_stress_tests.py,Controlled stress-test entrypoint,StarTrackerBench_complete_package/code/run_stress_tests.py,Included: needed to run stress tests
+scripts/analyze_existing_results.py,Post-processing script for existing results,StarTrackerBench_complete_package/code/analyze_existing_results.py,Included: useful optional reporting script
+src/startracker/__init__.py,Python package initializer,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/benchmark.py,Centroid benchmark execution and analysis helpers,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/centroid.py,COG weighted Gaussian and iterative centroid algorithms,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/features.py,Image-quality feature extraction,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/ml_selector.py,Adaptive ML classifier and utility-regression selector logic,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/noise.py,Simulated spaceborne noise models,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/pipeline.py,Main benchmark pipeline,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/research_reports.py,Validation reporting statistical tests and plots,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/synthetic.py,Synthetic star-image generation,StarTrackerBench_complete_package/code/startracker,Included: source package
+src/startracker/utils.py,Shared I/O and config utilities,StarTrackerBench_complete_package/code/startracker,Included: source package
+figures/error_runtime_pareto.png,Selected paper figure: error-runtime trade-off,data_fast_300_v2/results/paper_figures,Included: small final figure only
+figures/oracle_selection_agreement.png,Selected paper figure: oracle agreement,data_fast_300_v2/results/paper_figures,Included: small final figure only
+figures/near_oracle_threshold_plot.png,Selected paper figure: near-oracle thresholds,data_fast_300_v2/results/paper_figures,Included: small final figure only
+figures/feature_importance.png,Selected paper figure: feature importance,data_fast_300_v2/results/paper_figures,Included: small final figure only
+figures/combined_stress_test_multipanel.png,Selected paper figure: consolidated stress tests,stress_results_consolidated/paper_figures,Included: small final figure only
+paper/fixed_star_centroiding_paper.pdf,Latest fixed paper PDF,Prepared paper artifact,Included: paper artifact requested if available
+paper/paper_latex_package_overleaf.zip,Overleaf-ready LaTeX paper package,Prepared paper artifact,Included: paper artifact requested if available
+results_summary/benchmark_key_results.md,Concise validated benchmark summary,Created from validated result values,Included: concise results without raw data
+results_summary/stress_test_key_results.md,Concise stress-test summary,Created from consolidated stress-test outputs,Included: concise results without raw data
+results_summary/statistical_significance_summary.md,Statistical significance summary,Created from validated result values,Included: concise results without raw data
+results_summary/limitations.md,Explicit project limitations,Created for GitHub repo,Included: scientific caution and scope
+EXCLUDED:data_fast_300_v2,Full generated benchmark output tree,Generated benchmark outputs,Excluded: large generated datasets and reproducible raw outputs
+EXCLUDED:stress_results_consolidated,Full consolidated stress-test output tree,Generated stress-test outputs,Excluded: only selected figures and concise summaries included
+EXCLUDED:paper_draft_revised,Markdown drafts and intermediate citation reports,Paper draft preparation outputs,Excluded: not needed in clean code repository
+EXCLUDED:paper_latex_package,Full local LaTeX package,Paper preparation outputs,Excluded: Overleaf ZIP copied instead
+EXCLUDED:StarTrackerBench_complete_package.zip,Large packaged archive,Prior packaged archive,Excluded: redundant with cleaned source files
+EXCLUDED:__pycache__,Python bytecode caches,Source package,Excluded: generated cache files
+EXCLUDED:.venv,Local virtual environment,Local environment,Excluded: machine-specific dependency environment
+EXCLUDED:.git,Existing git metadata if any,Source folders,Excluded from copy; repository may be initialized fresh

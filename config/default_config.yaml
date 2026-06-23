@@ -1,0 +1,41 @@
+seed: 42
+image_size: 64
+num_images: 1000
+noise_levels: [0.03, 0.08, 0.15, 0.30, 0.55, 0.80, 1.00]
+noise_types:
+  - gaussian
+  - hot_pixels
+  - dead_pixels
+  - cosmic_rays
+  - motion_blur
+  - gaussian_hot_pixels
+  - motion_blur_gaussian
+  - cosmic_rays_gaussian
+algorithms:
+  enabled:
+    - cog
+    - weighted
+    - gaussian_fit
+    - iterative
+generator:
+  min_brightness: 0.12
+  max_brightness: 1.0
+  faint_star_probability: 0.35
+  faint_brightness_min: 0.08
+  faint_brightness_max: 0.32
+  sigma_min: 0.65
+  sigma_max: 3.2
+  ellipticity_max: 2.2
+  background_min: 0.015
+  background_max: 0.12
+  margin: 10
+ml:
+  model: random_forest
+  test_size: 0.30
+  utility_lambdas: [0.0, 0.1, 0.25, 0.5, 1.0]
+  primary_lambda: 0.25
+  primary_mode: mode_b
+  classifier_trees: 160
+  regressor_trees: 180
+  quick_classifier_trees: 50
+  quick_regressor_trees: 60
