@@ -105,7 +105,7 @@ python scripts/run_stress_tests.py --config config/default_config.yaml --out out
 
 The `paper/` folder contains the current draft PDF and an Overleaf-ready LaTeX ZIP package when available. The `figures/` folder contains selected paper figures only, not the full result tree.
 
-Paper link: **TODO: add preprint or publication URL when available.**
+Paper link: **Current manuscript draft and LaTeX package are available in the `paper/` folder. Preprint/publication link will be added after formal release.**
 
 ## How To Cite
 
